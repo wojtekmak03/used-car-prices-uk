@@ -16,34 +16,38 @@
 3. Build a **classification model** predicting **previous owner count**
 4. Deploy a **web application** for live car price estimation
 
----
-
-##  Project Structure
-├── data/ # Raw & processed datasets
-│  ├──data_imputed.xlsx #imputed data
-│  └── used_cars_UK.csv #Raw data
+```text
+.
+├── data/
+│   ├── data_imputed.xlsx
+│   └── used_cars_UK.csv
 │
-├── notebooks/ # Analytical work
-│ ├── EDA.ipynb # Market exploration & visualization
-│ ├── Regression.ipynb # Price prediction models
-│ └── Classification.ipynb # Previous owner count classifier
+├── notebooks/
+│   ├── EDA.ipynb
+│   ├── Regression.ipynb
+│   └── Classification.ipynb
 │
 ├── src/
-│ └── cleaning.py # Data cleaning functions
-│ 
+│   └── cleaning.py
 │
 ├── tests/
-│ └── test_cleaning.py # Unit tests (pytest)
+│   └── test_cleaning.py
 │
-├── app.py # Streamlit web app
-├── cars_price_model.pkl # Final CatBoost model (saved)
-│── cars_owners_clf.pkl # Classification random forest model
+├── app.py
+├── cars_price_model.pkl
+├── cars_owners_clf.pkl
 │
-├── raport_pl.pdf # Polish full report
-├── raport_eng.pdf # English full report
+├── raport_pl.pdf
+├── raport_eng.pdf
 │
 ├── requirements.txt
 └── README.md
+```
+
+
+
+
+
 
 ##  Key Methods & Techniques
 
@@ -55,4 +59,5 @@
 | **Modeling (Classification)** | Logistic Regression, CatBoostClassifier |
 | **Evaluation** | RMSE, MAE, F1-score, Confusion Matrix, Learning Curves |
 | **Explainability** | **SHAP feature importance** for CatBoost |
+
 
